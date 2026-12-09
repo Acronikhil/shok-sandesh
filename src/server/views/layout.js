@@ -45,6 +45,9 @@ ${jsonLd ? html`<script type="application/ld+json">${raw(JSON.stringify(jsonLd).
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="${FONTS}" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
+<!-- Anonymous visit counter for dubeynikhil.in's admin dashboard. Only the public landing pages are
+     counted (data-only): card and account URLs can carry family names, so they send nothing. -->
+<script defer src="https://dubeynikhil.in/t.js" data-app="shoksandesh" data-only="/,/en"></script>
 ${head}
 </head>
 <body class="bg-page min-h-dvh font-sans text-maroon-900 antialiased">
